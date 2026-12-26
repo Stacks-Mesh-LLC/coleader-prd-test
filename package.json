@@ -6,8 +6,8 @@
   "scripts": {
     "setup": "tsx scripts/setup.ts",
     "prepare": "husky",
-    "dev": "node init && DEV_MODE=true vite",
-    "build": "node init && tsc -b --incremental && vite build",
+    "dev": "DEV_MODE=true vite",
+    "build": "tsc -b --incremental && vite build",
     "typecheck": "tsc -b --incremental --noEmit",
     "lint": "eslint .",
     "preview": "npm run build && vite preview",
